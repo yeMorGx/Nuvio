@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/dist/client/link";
 import Image from "next/image";
 import {
     useEffect,
@@ -127,9 +128,13 @@ export function Profile() {
                         Meu Perfil
                     </button>
 
-                    <button className="dropdown-item">
+                    <Link href="/client-portal" className="dropdown-item">
                         Portal do Cliente
-                    </button>
+                    </Link>
+
+                    <Link href="/admin/login" className="dropdown-item">
+                        Admin
+                    </Link>
 
                     <button
                         className="

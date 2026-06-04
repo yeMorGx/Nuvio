@@ -91,6 +91,14 @@
   --admin-foreground: #1a1f1b;
   --admin-card: #ffffff;
   --admin-card-border: #d5ddd7;
+  
+  .report-card {
+  background: var(--card);
+  border: 1px solid var(--card-border);
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: var(--shadow);
+}
 }
 
 .dark {
